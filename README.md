@@ -5,6 +5,8 @@
 Bachelor's thesis project by Konstantinos Gkezerlis, Department of Informatics, University of Piraeus (2026).
 Supervisor: Prof. Aggelos Pikrakis.
 
+**[Read the full thesis (PDF, in Greek)](thesis.pdf)**
+
 ## What this is
 
 A simulated robot that finds a sound source **by hearing alone**. It has no camera, no LiDAR and no map.
