@@ -1,0 +1,39 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Bb]uild/
+/[Bb]uilds/
+/[Uu]ser[Ss]ettings/
+/[Rr]ecordings/
+/DemosRobot/
+/results/
+/Assets/Demonstrations/
+/Assets/Demonstrations.meta
+/Assets/results/
+/Assets/results.meta
+*.demo
+*.pt
+events.out.tfevents.*
+/.vs/
+/.vscode/
+/.idea/
+/*.csproj
+/*.sln
+/*.slnx
+mono_crash.*
+venv/
+.venv/
+__pycache__/
+/Assets/Brick Project Studio/
+/Assets/Brick Project Studio.meta
+/Assets/nappin/
+/Assets/nappin.meta
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+/Assets/Brick Project Studio/
+/Assets/Brick Project Studio.meta
+/Assets/nappin/
+/Assets/nappin.meta
+/Assets/_Recovery/
+/Assets/_Recovery.meta
